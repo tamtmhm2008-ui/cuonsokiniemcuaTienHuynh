@@ -22,20 +22,9 @@ const musicName =
 const musicList = [
 
     {
-        name: "A Thousand Years",
+        name: " Tình Yêu Màu Nắng ☀️",
         src: "music1.mp3"
     },
-
-    {
-        name: "Until I Found You",
-        src: "music2.mp3"
-    },
-
-    {
-
-        name: "River Flows in You",
-        src: "music3.mp3"
-    }
 
 ];
 
@@ -299,12 +288,13 @@ const memories = [
     {
         date: "📅 07/12/2026",
 
-        title: "Bí Mật",
+        title: "Kỷ niệm 3 năm của đôi ta ❤️",
 
-        text: "Đang được cập nhật 💖"
+        text: " Chào em nha my honey , đây có lẽ là kỷ niệm mà anh có thể chuẩn bị kỹ lưỡng nhất cho em từ khi mình quen nhau đó . Anh đã luôn cảm thấy có lỗi với em rất nhiều , vì bản thân anh chưa cho em một buổi kỉ niệm nào đặc biệt hết . Thế nhưng vào năm nay anh đã cố gắng hơn rất nhiều để có thể cho em được một ngày thật vui , anh biết là đã rất lâu rồi mà mãi giờ anh mới có thể cho em được như vậy . Anh sẽ cố gắng hơn nữa để mỗi năm lại có thể cho em một ngày kỉ niệm trọn vẹn . Anh chúc người anh yêu hôm nay sẽ thật vui , thật hạnh phúc , làm những điều mình muốn trong cuộc sống được thuận lợi và luôn giữ nụ cười trên môi nhaaaa 😝😝 , ANH YÊU EM MY HONEY 😘😘"
     }
 
 ];
+
 
 
 let memoryIndex = 0;
@@ -603,7 +593,7 @@ document.addEventListener("click", function(event) {
         "❤️",
         "💖",
         "💕",
-        "Anh Yêu Em 😘"
+        " Anh Yêu Em 😘"
     ];
 
     heart.textContent =
